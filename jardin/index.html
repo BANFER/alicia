@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Jardín">
+<meta name="theme-color" content="#1d4f8c">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Un jardín para dibujar.">
+<meta property="og:title" content="El Jardín de Alicia">
+<meta property="og:description" content="Lo que dibujes se vuelve real. Toca para jugar.">
+<meta property="og:image" content="https://banfer.github.io/alicia/jardin/img/portada.jpg">
+<title>El Jardín de Alicia</title>
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="icon" href="img/icono.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud" class="oculto">
+  <div id="cuenta"><img src="img/it_margarita.webp" alt=""><b id="nflores">0</b></div>
+  <div id="nombre"></div>
+  <button id="musica" aria-label="Música">♪</button>
+</div>
+
+<div id="pista" class="oculto"></div>
+
+<div id="globo" class="oculto">
+  <div id="cara"></div>
+  <p id="texto"></p>
+  <span id="sigue">toca para seguir</span>
+</div>
+
+<div id="poderes" class="oculto">
+  <button data-p="hielo">❄️<small>hielo</small></button>
+  <button data-p="fuego">🔥<small>fuego</small></button>
+</div>
+
+<div id="portada" class="capa">
+  <div class="titulo">
+    <h1>El <span class="j">J</span>ardín<br>de Alicia</h1>
+    <p>lo que dibujes se vuelve real</p>
+  </div>
+  <div class="abajo">
+    <div class="barra"><i id="carga"></i></div>
+    <button id="jugar" class="btn oculto">Empezar</button>
+    <button id="continuar" class="btn claro oculto">Continuar donde me quedé</button>
+  </div>
+</div>
+
+<div id="tarjeta" class="capa oculto"><div class="papel" id="papel"></div></div>
+
+<div id="flor" class="capa oculto">
+  <div class="papel mesa">
+    <h2>Diseña tu flor</h2>
+    <p class="chico">Dibuja un pétalo y mira lo que pasa</p>
+    <canvas id="cf"></canvas>
+    <div class="fila" id="colores"></div>
+    <div class="fila">
+      <button class="mini" id="fherr">🌸 pétalo</button>
+      <button class="mini" id="fnum">× 6</button>
+      <button class="mini" id="fundo">↩ borrar</button>
+    </div>
+    <button class="btn" id="flista">¡Esta es mi flor!</button>
+  </div>
+</div>
+
+<div id="elegir" class="oculto">
+  <button class="mini" id="cizq">◀</button>
+  <button class="btn" id="cok">Esta le gusta</button>
+  <button class="mini" id="cder">▶</button>
+</div>
+
+<div id="editor" class="oculto">
+  <div id="selbar" class="oculto">
+    <button data-a="menos">−</button><button data-a="mas">+</button>
+    <button data-a="gira">⇋</button><button data-a="borra">🗑</button>
+  </div>
+  <div class="fila" id="eopc">
+    <button class="mini" id="epared">🎨 pared</button>
+    <button class="mini" id="etecho">🏠 techo</button>
+    <button class="mini" id="elapiz">✏️ lápiz</button>
+    <button class="mini" id="eundo">↩</button>
+  </div>
+  <div id="charola"></div>
+  <button class="btn" id="elisto">Terminé mi casa</button>
+</div>
+
+<div id="giro"><div>🌸<br>Pon tu celular parado<br>para dibujar mejor</div></div>
+
+<script src="arte.js"></script>
+<script src="juego.js"></script>
+</body>
+</html>
