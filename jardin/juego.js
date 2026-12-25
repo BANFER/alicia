@@ -18,7 +18,7 @@ const TXT = {
   niveles: ['El pueblo sin terminar', 'La florería', 'Hielo y fuego', 'La casa de Taco', 'Tu casa'],
   carta: {
     h: 'Feliz Navidad, Alicia',
-    p: ['Esta era la versión que te estaba preparando. Como sé que te gusta dibujar, la arquitectura y las flores, quise que todo lo que te gusta cupiera en este juego.',
+    p: ['Esta era la versión que te estaba preparando. Quise que todo lo que te gusta cupiera en este juego.',
         'Quería que la tuvieras en Navidad. No tienes que contestarme nada, solo espero que te haya sacado una sonrisa.',
         'Que te la pases muy bonito, y dale un abrazo a Taco de mi parte.'],
     f: '— Banfer',
