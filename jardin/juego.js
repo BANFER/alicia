@@ -10,7 +10,7 @@
 const TXT = {
   bienvenida: {
     h: 'Hola, Alicia',
-    p: ['Este juego es tu regalo de Navidad.',
+    p: ['Esta es la versión del juego que te estaba preparando, y quería dártela en Navidad.',
         'Aquí tú eres la arquitecta: <b>lo que dibujes con el dedo se vuelve real.</b>',
         'No se puede perder y no hay prisa. Taco es tu ingeniero en jefe (duerme en horas de trabajo).'],
     b: '¡Vamos, Taco!',
@@ -18,9 +18,9 @@ const TXT = {
   niveles: ['El pueblo sin terminar', 'La florería', 'Hielo y fuego', 'La casa de Taco', 'Tu casa'],
   carta: {
     h: 'Feliz Navidad, Alicia',
-    p: ['Sé que te gusta dibujar, la arquitectura y las flores, así que quise hacerte un lugar donde todo eso cupiera junto.',
-        'No tienes que contestarme nada. Solo espero que te haya sacado una sonrisa.',
-        'Que tengas una Navidad muy bonita, y dale un abrazo a Taco de mi parte.'],
+    p: ['Esta era la versión que te estaba preparando. Como sé que te gusta dibujar, la arquitectura y las flores, quise que todo eso cupiera en el juego.',
+        'Quería que la tuvieras en Navidad. No tienes que contestarme nada, solo espero que te haya sacado una sonrisa.',
+        'Que te la pases muy bonito, y dale un abrazo a Taco de mi parte.'],
     f: '— Banfer',
   },
 };
